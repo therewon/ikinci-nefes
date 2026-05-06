@@ -1,7 +1,7 @@
 import React from 'react'
 import Komanda from '../assets/komanda.png'
 
-const About = () => {
+const AboutSection = () => {
   return (
     <div className='mx-auto max-w-7xl py-8'>
         <h1 className='text-[40px] text-[#1B1B1B] mb-6'>Haqqımızda</h1>
@@ -19,4 +19,4 @@ const About = () => {
   )
 }
 
-export default About
+export default AboutSection
