@@ -1,6 +1,6 @@
 import React from 'react'
 import { services } from '../assets/data'
-import ServiceImg from '../assets/services-image.png'
+import ServiceImg from '../assets/service-section-image.png'
 import { FiArrowUpRight } from 'react-icons/fi'
 
 const ServiceSection = () => {
@@ -15,11 +15,11 @@ const ServiceSection = () => {
 
       <div className='grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6 lg:gap-8'>
         {services.map((item, index) => (
-          <div className='rounded-xl bg-white p-6 sm:p-8 flex flex-col' key={index}>
-            <img src={ServiceImg} alt="" className='w-16 h-16 sm:w-17.5 sm:h-17.5 mb-6 sm:mb-8'/>
-            <h4 className='font-semibold text-lg sm:text-xl mb-3'>{item.title}</h4>
-            <p className='text-[#6B7280] mb-5 text-sm sm:text-base flex-1'>{item.description}</p>
-            <button className='flex justify-between w-full text-[#4CAF50] hover:opacity-80 transition-opacity mt-auto'>
+          <div className='rounded-3xl bg-white p-6 sm:p-8 border-b-2 border-[#F7941D]' key={index}>
+            <img src={ServiceImg} alt="" className='w-full rounded-2xl mb-3'/>
+            <h4 className='font-semibold text-lg sm:text-2xl mb-1 text-[#4CAF50]'>{item.title}</h4>
+            <p className='text-[#6B7280] mb-6 text-sm sm:text-base'>{item.description}</p>
+            <button className='flex justify-between w-full text-[#4CAF50] font-medium text-sm hover:opacity-80 transition-opacity mt-auto'>
               Ətraflı öyrən <FiArrowUpRight />
             </button>
           </div>

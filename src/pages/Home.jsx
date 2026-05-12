@@ -8,7 +8,7 @@ import BlogSection from '../components/BlogSection'
 
 const Home = () => {
   return (
-    <div className='bg-[#F8F8F9]'>
+    <div className='bg-[#F8FAF8]'>
       <Hero />
       <AboutSection />
       <ServiceSection />

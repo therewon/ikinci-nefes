@@ -10,29 +10,35 @@ export const menu = [
 
 export const services = [
   {
-    title: "Ailə Məsləhətləşməsi",
-    description: "Ailə münasibətlərini gücləndirmək və ünsiyyət problemlərini həll etmək"
+    id: 1,
+    title: "Fərdi Psixologiya",
+    description: "Şəxsi problemləriniz üçün",
   },
   {
-    title: "Fərdi Terapiya",
-    description: "Şəxsi çətinliklərinizi həll etmək üçün fərdi yanaşma və peşəkar dəstək"
+    id: 2,
+    title: "Ailə Terapiyası",
+    description: "Ailə münasibətlərini gücləndirin",
   },
   {
-    title: "Qrup Terapiyası",
-    description: "Oxşar problemləri olan insanlarla birlikdə inkişaf etmək imkanı"
+    id: 3,
+    title: "Uşaq Psixologiyası",
+    description: "Uşaqlarınızın inkişafı üçün",
   },
   {
-    title: "Online Konsultasiya",
-    description: "Rahat formatda, evdən çıxmadan peşəkar psixoloji yardım"
+    id: 4,
+    title: "Loqopediya",
+    description: "Nitq problemlərinin həlli",
   },
   {
-    title: "Travma Terapiyası",
-    description: "Keçmiş travmaların təsirini azaltmaq və emosional sağlamlığı bərpa etmək"
+    id: 5,
+    title: "Duyğu Bütünləşməsi",
+    description: "Duyğu sisteminin inkişafı",
   },
   {
-    title: "Şəxsi İnkişaf",
-    description: "Şəxsi çətinliklərinizi həll etmək üçün fərdi yanaşma və peşəkar dəstək"
-  }
+    id: 6,
+    title: "Refleksologiya",
+    description: "Fiziki və emosional balans",
+  },
 ];
 
 
@@ -45,24 +51,24 @@ export const therapists = [
     isCertified: true
   },
   {
-    name: "Rəşad Məmmədov",
-    specialty: "Ailə Terapevti",
-    rating: 5.0,
-    experience: 8,
+    name: "Dr. Leyla Əliyeva",
+    specialty: "Klinik Psixoloq",
+    rating: 4.9,
+    experience: 12,
     isCertified: true
   },
   {
-    name: "Nigar Həsənova",
-    specialty: "Uşaq Psixoloqu",
+    name: "Dr. Leyla Əliyeva",
+    specialty: "Klinik Psixoloq",
     rating: 4.9,
-    experience: 10,
+    experience: 12,
     isCertified: true
   },
   {
-    name: "Elçin Quliyev",
-    specialty: "Travma Mütəxəssisi",
+    name: "Dr. Leyla Əliyeva",
+    specialty: "Klinik Psixoloq",
     rating: 4.9,
-    experience: 15,
+    experience: 12,
     isCertified: true
   }
 ];
@@ -117,3 +123,5 @@ export const blogs = [
     link: "#",
   },
 ];
+
+export const terapefts = ['Psixoloq', 'Psixopedaqoq', 'Loqoped', 'Duyu Bütövləmə', 'Refleksoloq']
