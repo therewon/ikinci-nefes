@@ -1,6 +1,5 @@
 import React from 'react'
 import { blogs } from '../assets/data'
-import BlogImg from '../assets/blog-image.png'
 import DateIcon from '../assets/date.svg'
 import { FaArrowRight } from 'react-icons/fa'
 
@@ -17,13 +16,13 @@ const BlogSection = () => {
       <div className='grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6 lg:gap-8'>
         {blogs.map((item, index) => (
           <div key={index} className='rounded-2xl bg-white overflow-hidden flex flex-col'>
-            <img src={BlogImg} alt="" className='w-full object-cover'/>
+            <img src={item.image} alt="" className='w-full object-cover h-71.25 object-top'/>
             <div className='px-4 sm:px-3.5 py-5 sm:py-6 flex flex-col flex-1'>
               <p className='font-semibold text-sm mb-3 flex items-center gap-1.5 text-[#6B7280]'>
                 <img src={DateIcon} alt="" />
                 {item.date}
               </p>
-              <h4 className='font-semibold text-base sm:text-lg mb-3'>{item.title}</h4>
+              <h4 className='font-semibold text-base sm:text-lg mb-6'>{item.title}</h4>
               <p className='text-[#6B7280] mb-5 text-sm sm:text-base flex-1'>{item.description}</p>
               <hr className='border-gray-300'/>
               <div className='pt-4 sm:pt-5'>

@@ -1,7 +1,7 @@
 import React from 'react'
 import HeroImage from '../assets/hero-image.png'
 import { SlArrowRight } from 'react-icons/sl'
-import Line from '../assets/hero-line.png'
+import Line from '../assets/line.svg'
 
 const Hero = () => {
   return (
@@ -10,10 +10,9 @@ const Hero = () => {
 
         {/* Text Content */}
         <div className='flex flex-col gap-6 lg:gap-10 text-center lg:text-left items-center lg:items-start'>
-          <h1 className='font-bold text-4xl sm:text-5xl lg:text-[56px] leading-tight bg-linear-to-r from-[#4CAF50] to-[#FF9800] bg-clip-text text-transparent'>
-            Psixi Sağlamlığınız <br className='hidden sm:block' />
-            Üçün Peşəkar <br className='hidden sm:block' />
-            Dəstək
+          <h1 className='relative font-bold text-4xl sm:text-5xl lg:text-[56px] leading-tight bg-linear-to-r from-[#4CAF50] to-[#FF9800] bg-clip-text text-transparent'>
+            İkinci Nəfəsinizi <br className='hidden sm:block' /> Tapın
+            <img src={Line} alt="" className='absolute -bottom-4 left-0 hidden lg:block'/>
           </h1>
 
           <p className='font-light text-base sm:text-lg lg:text-xl text-[#3C3C3C] max-w-md lg:max-w-none leading-relaxed'>

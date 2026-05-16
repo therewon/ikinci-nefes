@@ -18,7 +18,7 @@ const Navbar = () => {
 
     return (
         <header className='bg-[#FDFEFD] border-b border-[#CCCCCC] relative z-50'>
-            <div className='max-w-7xl mx-auto flex items-center justify-between gap-4 py-2 px-4 sm:px-6 lg:px-8'>
+            <div className='max-w-7xl mx-auto flex items-center justify-between lg:gap-14 py-2 px-4 sm:px-6 lg:px-8'>
 
                 {/* ── Logo ── */}
                 <Link to="/" onClick={close} className='shrink-0'>
@@ -26,7 +26,7 @@ const Navbar = () => {
                 </Link>
 
                 {/* ── Desktop Nav ── */}
-               <nav className='hidden lg:grid grid-cols-7 w-full justify-between items-center gap-4 text-center'>
+               <nav className='hidden lg:flex w-full justify-between items-center gap-4 text-center'>
                     {menu.map((item) => (
                         <NavLink
                             key={item.path}

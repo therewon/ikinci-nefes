@@ -1,8 +1,12 @@
+import BlogImg1 from '../assets/blog-section-1.png'
+import BlogImg2 from '../assets/blog-section-2.png'
+import BlogImg3 from '../assets/blog-section-3.png'
+
 export const menu = [
   { path: "/", name: "Ana səhifə" },
   { path: "/about", name: "Haqqımızda" },
   { path: "/services", name: "Xidmətlər" },
-  { path: "/psychologists", name: "Psixoloqlar" },
+  { path: "/psychologists", name: "Mütəxəssislər" },
   { path: "/tests", name: "Testlər" },
   { path: "/blog", name: "Blog" },
   { path: "/contact", name: "Əlaqə" }
@@ -100,26 +104,32 @@ export const tests = [
 export const blogs = [
   {
     id: 1,
+    image: BlogImg1,
     category: "Psixoloji Sağlamlıq",
     date: "15 Aprel 2026",
-    title: "Streslə Necə Mübarizə Aparmaq Olar?",
-    description: "Gündelik həyatda stresslə başa çıxmaq üçün effektiv metodlar və praktiki məsləhətlər",
+    title: "Uşaqlarla Effektiv Ünsiyyət",
+    description:
+      "Valideynlər üçün uşaqlarla sağlam əlaqə qurmaq və onları başa düşmək yolları",
     link: "#",
   },
   {
     id: 2,
+    image: BlogImg2,
     category: "Psixoloji Sağlamlıq",
     date: "15 Aprel 2026",
-    title: "Özünə İnam və Özünü Qəbul",
-    description: "Özünəinamı artırmaq və özünü olduğu kimi qəbul etməyin əhəmiyyəti",
+    title: "Streslə Necə Mübarizə Aparmaq Olar?",
+    description:
+      "Gündelik həyatda stresslə başa çıxmaq üçün effektiv metodlar və praktiki məsləhətlər",
     link: "#",
   },
   {
     id: 3,
+    image: BlogImg3,
     category: "Psixoloji Sağlamlıq",
     date: "15 Aprel 2026",
-    title: "Uşaqlarla Effektiv Ünsiyyət",
-    description: "Valideynlər üçün uşaqlarla sağlam əlaqə qurmaq və onları başa düşmək yolları",
+    title: "Özünə İnam və Özünü Qəbul",
+    description:
+      "Özünəinamı artırmaq və özünü olduğu kimi qəbul etməyin əhəmiyyəti",
     link: "#",
   },
 ];

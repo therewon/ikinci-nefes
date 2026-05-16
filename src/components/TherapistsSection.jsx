@@ -11,7 +11,7 @@ const TherapistsSection = () => {
     <div className='mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-10 lg:py-12'>
       <div className='flex justify-between items-center mb-6'>
         <div className=''>
-          <h1 className='text-3xl sm:text-4xl lg:text-[40px] text-[#1B1B1B] mb-1.5'>Psixo-Terapeftlərimiz</h1>
+          <h1 className='text-3xl sm:text-4xl lg:text-[40px] text-[#1B1B1B] mb-1.5'>Mütəxəssislər</h1>
           <p className='text-base sm:text-lg text-[#6B7280]'>Sizin ehtiyaclarınıza uyğun psixoloji xidmətlər</p>
         </div>
         <button onClick={() => isShow(prev => !prev)} className='flex gap-2 items-center'>
