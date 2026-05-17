@@ -170,3 +170,54 @@ export const terapefts = [
   'Duyu bütünləmə',
   'Refleksoloq'
 ]
+
+export const psychologyTests = [
+  {
+    id: 1,
+    title: "Stress Testi",
+    description: "Stress səviyyənizi ölçün və tövsiyələr alın",
+    duration: "5 dəqiqə",
+    questions: "15 sual",
+    free: true,
+  },
+  {
+    id: 2,
+    title: "Depressiya Testi",
+    description: "Depressiya əlamətlərini müəyyən edin",
+    duration: "5 dəqiqə",
+    questions: "15 sual",
+    free: true,
+  },
+  {
+    id: 3,
+    title: "Təşviş Testi",
+    description: "Təşviş pozğunluğu riskini qiymətləndirin",
+    duration: "5 dəqiqə",
+    questions: "15 sual",
+    free: true,
+  },
+  {
+    id: 4,
+    title: "Emosional Zəka Testi",
+    description: "Emosional zəka səviyyənizi ölçün",
+    duration: "5 dəqiqə",
+    questions: "15 sual",
+    free: true,
+  },
+  {
+    id: 5,
+    title: "Depressiya Testi",
+    description: "Depressiya əlamətlərini müəyyən edin",
+    duration: "5 dəqiqə",
+    questions: "15 sual",
+    free: true,
+  },
+  {
+    id: 6,
+    title: "Təşviş Testi",
+    description: "Təşviş pozğunluğu riskini qiymətləndirin",
+    duration: "5 dəqiqə",
+    questions: "15 sual",
+    free: true,
+  },
+];
