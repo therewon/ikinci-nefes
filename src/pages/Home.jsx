@@ -12,7 +12,7 @@ const Home = () => {
       <Hero />
       <AboutSection />
       <ServiceSection />
-      <TherapistsSection />
+      <TherapistsSection count={3}/>
       <TestSection />
       <BlogSection />
     </div>

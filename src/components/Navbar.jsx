@@ -7,7 +7,6 @@ import SearchIcon from '../assets/search-icon.png'
 
 const Navbar = () => {
     const [mobileOpen, setMobileOpen] = useState(false)
-    const [searchOpen, setSearchOpen] = useState(false)
 
     useEffect(() => {
         document.body.style.overflow = mobileOpen ? 'hidden' : ''
@@ -22,7 +21,7 @@ const Navbar = () => {
 
                 {/* ── Logo ── */}
                 <Link to="/" onClick={close} className='shrink-0'>
-                    <img src="/logo.png" alt="Logo" className='' />
+                    <img src="/logo.png" alt="Logo" className='w-25 lg:w-37.5' />
                 </Link>
 
                 {/* ── Desktop Nav ── */}
@@ -51,24 +50,12 @@ const Navbar = () => {
                         <option value="az">AZ</option>
                     </select>
 
-                    {/* Search button */}
-                    <button
-                        onClick={() => setSearchOpen(!searchOpen)}
-                        className='p-2 rounded-lg text-[#6B7280] hover:text-[#1B1B1B] hover:bg-[#F3F4F6] transition-colors'
-                        aria-label='Axtar'
-                    >
-                        <img src={SearchIcon} alt="" className='w-5 h-5' />
-                    </button>
 
                     {/* CTA button */}
-                    <button className='hidden sm:inline-flex items-center bg-[#4CAF50] text-white rounded-2xl py-2 px-4 lg:px-5 text-sm font-medium whitespace-nowrap hover:bg-[#43A047] active:bg-[#388E3C] transition-colors'>
+                    <button className='items-center bg-[#4CAF50] text-white rounded-2xl py-2 px-4 lg:px-5 text-sm font-medium whitespace-nowrap hover:bg-[#43A047] active:bg-[#388E3C] transition-colors'>
                         Seansa yazıl
                     </button>
 
-                    {/* Mobile CTA — compact */}
-                    <button className='sm:hidden inline-flex items-center bg-[#4CAF50] text-white rounded-xl py-1.5 px-3 text-xs font-medium whitespace-nowrap hover:bg-[#43A047] transition-colors'>
-                        Yazıl
-                    </button>
 
                     {/* Hamburger — mobile only */}
                     <button
@@ -82,28 +69,7 @@ const Navbar = () => {
                 </div>
             </div>
 
-            {/* ── Search bar — expands below header ── */}
-            {searchOpen && (
-                <div className='border-t border-[#CCCCCC] px-4 sm:px-6 lg:px-8 py-3 bg-[#FDFEFD]'>
-                    <div className='max-w-7xl mx-auto'>
-                        <div className='flex items-center gap-2 bg-[#F3F4F6] rounded-xl px-4 py-2.5'>
-                            <img src={SearchIcon} alt="" className='w-4 h-4 shrink-0 opacity-50' />
-                            <input
-                                autoFocus
-                                type="text"
-                                placeholder='Axtar...'
-                                className='flex-1 bg-transparent text-sm text-[#1B1B1B] placeholder-[#9CA3AF] outline-none'
-                            />
-                            <button
-                                onClick={() => setSearchOpen(false)}
-                                className='text-[#9CA3AF] hover:text-[#1B1B1B] transition-colors'
-                            >
-                                <HiX size={16} />
-                            </button>
-                        </div>
-                    </div>
-                </div>
-            )}
+            
 
             {/* ── Mobile Menu ── */}
             {mobileOpen && (

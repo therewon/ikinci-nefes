@@ -5,36 +5,36 @@ import StarIcon from '../assets/star-icon.png'
 import { FaArrowRight } from 'react-icons/fa'
 import { IoFilter } from 'react-icons/io5'
 
-const TherapistsSection = () => {
+const TherapistsSection = ({count}) => {
   const [show, isShow] = useState(false)
+  const [active, setActive] = useState('Hamısı')
   return (
-    <div className='mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-10 lg:py-12'>
-      <div className='flex justify-between items-center mb-6'>
-        <div className=''>
-          <h1 className='text-3xl sm:text-4xl lg:text-[40px] text-[#1B1B1B] mb-1.5'>Mütəxəssislər</h1>
-          <p className='text-base sm:text-lg text-[#6B7280]'>Sizin ehtiyaclarınıza uyğun psixoloji xidmətlər</p>
-        </div>
-        <button onClick={() => isShow(prev => !prev)} className='flex gap-2 items-center'>
-          <IoFilter size={24} /> Filterler
-        </button>
-      </div>
+    <div className='mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-10 lg:py-12.5'>
+      <h1 className='text-3xl sm:text-4xl lg:text-[40px] text-[#1B1B1B] mb-2'>Mütəxəssislər</h1>
+      <p className='text-base sm:text-lg text-[#6B7280] mb-6'>Sizin ehtiyaclarınıza uyğun psixoloji xidmətlər</p>
 
 
-      {
-        show && (
-          <div className='flex flex-wrap gap-2 mb-6'>
-            {
-              terapefts.map((item, index) => (
-                <div key={index} className='py-2.5 px-4 border border-[#F7941D] rounded-3xl text-[#F7941D] text-sm cursor-pointer hover:bg-[#F7941D] hover:text-white transition-colors'>{item}</div>
-              ))
-            }
+      <div className='flex flex-wrap gap-2 mb-6'>
+        {terapefts.map((item, index) => (
+          <div
+            key={index}
+            onClick={() => setActive(item)}
+            className={`
+            py-2 px-3 border rounded-3xl text-sm cursor-pointer transition-colors
+            ${active === item
+                ? 'text-[#F7941D] border-[#F7941D]'
+                : 'border-[#E0E0E0] text-[#6B7280] hover:bg-[#F7941D] hover:text-white'
+              }
+          `}
+          >
+            {item}
           </div>
-        )
-      }
+        ))}
+      </div>
 
       {/* Cards Grid */}
       <div className='grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-6 lg:gap-8 mb-6'>
-        {therapists.map((item, index) => (
+        {therapists.filter((item,index)=> index <= count).map((item, index) => (
           <div key={index} className='rounded-3xl overflow-hidden bg-white '>
             <img src={TherapistImg} alt="" className='w-full h-42.5 object-cover object-top block' />
             <div className='p-4 sm:p-6'>

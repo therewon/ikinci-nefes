@@ -74,6 +74,34 @@ export const therapists = [
     rating: 4.9,
     experience: 12,
     isCertified: true
+  },
+  {
+    name: "Dr. Leyla Əliyeva",
+    specialty: "Klinik Psixoloq",
+    rating: 4.9,
+    experience: 12,
+    isCertified: true
+  },
+  {
+    name: "Dr. Leyla Əliyeva",
+    specialty: "Klinik Psixoloq",
+    rating: 4.9,
+    experience: 12,
+    isCertified: true
+  },
+  {
+    name: "Dr. Leyla Əliyeva",
+    specialty: "Klinik Psixoloq",
+    rating: 4.9,
+    experience: 12,
+    isCertified: true
+  },
+  {
+    name: "Dr. Leyla Əliyeva",
+    specialty: "Klinik Psixoloq",
+    rating: 4.9,
+    experience: 12,
+    isCertified: true
   }
 ];
 
@@ -134,4 +162,11 @@ export const blogs = [
   },
 ];
 
-export const terapefts = ['Psixoloq', 'Psixopedaqoq', 'Loqoped', 'Duyu Bütövləmə', 'Refleksoloq']
+export const terapefts = [
+  'Hamısı',
+  'Psixoloq',
+  'Psixopedaqoq',
+  'Loqoped',
+  'Duyu bütünləmə',
+  'Refleksoloq'
+]
