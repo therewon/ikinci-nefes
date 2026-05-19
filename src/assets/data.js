@@ -179,6 +179,7 @@ export const psychologyTests = [
     duration: "5 dəqiqə",
     questions: "15 sual",
     free: true,
+    path: "/tests/stress-test",
   },
   {
     id: 2,
@@ -187,6 +188,7 @@ export const psychologyTests = [
     duration: "5 dəqiqə",
     questions: "15 sual",
     free: true,
+    path: "/tests/depressiya-testi",
   },
   {
     id: 3,
@@ -195,6 +197,7 @@ export const psychologyTests = [
     duration: "5 dəqiqə",
     questions: "15 sual",
     free: true,
+    path: "/tests/tesvis-testi",
   },
   {
     id: 4,
@@ -203,6 +206,7 @@ export const psychologyTests = [
     duration: "5 dəqiqə",
     questions: "15 sual",
     free: true,
+    path: "/tests/emosional-zeka-testi",
   },
   {
     id: 5,
@@ -211,6 +215,7 @@ export const psychologyTests = [
     duration: "5 dəqiqə",
     questions: "15 sual",
     free: true,
+    path: "/tests/depressiya-testi-2",
   },
   {
     id: 6,
@@ -219,5 +224,6 @@ export const psychologyTests = [
     duration: "5 dəqiqə",
     questions: "15 sual",
     free: true,
+    path: "/tests/tesvis-testi-2",
   },
 ];

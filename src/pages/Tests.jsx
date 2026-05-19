@@ -4,6 +4,7 @@ import ServiceImage from '../assets/services-image.png'
 import ClockImg from '../assets/clock.svg'
 import DocImg from '../assets/doc.svg'
 import { FaArrowDown, FaArrowRight } from 'react-icons/fa'
+import { Link, Outlet } from 'react-router-dom'
 
 const Tests = () => {
   return (
@@ -29,7 +30,7 @@ const Tests = () => {
                     <img src={DocImg} alt="" /> {item.questions}
                   </p>
                 </div>
-              <button className='w-full py-3 border rounded-2xl border-[#4CAF50] bg-[#F8FCF8] text-[#4CAF50] font-medium flex gap-2 items-center justify-center'>Testə başla <FaArrowRight /></button>
+              <Link to={item.path} className='w-full py-3 border rounded-2xl border-[#4CAF50] bg-[#F8FCF8] text-[#4CAF50] font-medium flex gap-2 items-center justify-center'>Testə başla <FaArrowRight /></Link>
               </div>
             ))
           }
@@ -41,6 +42,7 @@ const Tests = () => {
             </p>
           </div>
       </section>
+      <Outlet />
     </div>
   )
 }
